@@ -1,0 +1,131 @@
+.timeline-entry {
+  margin-bottom: 1.5rem;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(31, 135, 135, 0.1);
+  border: 1px solid rgba(103, 200, 204, 0.2);
+  transition: all 0.3s ease;
+}
+
+.timeline-entry:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(31, 135, 135, 0.15);
+}
+
+.entry-header {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(136, 201, 155, 0.3);
+}
+
+.entry-date {
+  color: rgb(31, 135, 135);
+  font-size: 1.1rem;
+}
+
+.entry-type {
+  color: rgb(103, 200, 204);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+.entry-content {
+  margin-bottom: 15px;
+}
+
+.report-summary,
+.vitals-data {
+  margin: 0;
+  padding: 12px;
+  background: rgba(136, 201, 155, 0.05);
+  border-radius: 6px;
+  border-left: 3px solid rgb(103, 200, 204);
+  color: #333;
+  line-height: 1.5;
+}
+
+.vitals-data {
+  border-left-color: rgb(136, 201, 155);
+}
+
+.report-summary b,
+.vitals-data b {
+  color: rgb(31, 135, 135);
+}
+
+.view-report-btn {
+  background: linear-gradient(135deg, rgb(31, 135, 135), rgb(103, 200, 204));
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.view-report-btn:hover {
+  background: linear-gradient(135deg, rgb(103, 200, 204), rgb(31, 135, 135));
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(31, 135, 135, 0.3);
+}
+
+.view-report-btn:active {
+  transform: translateY(0);
+}
+
+.entry-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(103, 200, 204, 0.3), transparent);
+  margin-top: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .timeline-entry {
+    padding: 15px;
+    margin-bottom: 1.2rem;
+  }
+  
+  .entry-date {
+    font-size: 1rem;
+  }
+  
+  .entry-type {
+    font-size: 0.85rem;
+  }
+  
+  .report-summary,
+  .vitals-data {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+  
+  .view-report-btn {
+    padding: 7px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .timeline-entry {
+    padding: 12px;
+  }
+  
+  .entry-header {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+  }
+  
+  .report-summary,
+  .vitals-data {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+}

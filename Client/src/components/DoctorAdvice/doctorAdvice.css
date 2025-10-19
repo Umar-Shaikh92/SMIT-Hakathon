@@ -1,0 +1,122 @@
+.doctor-advice-container {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(31, 135, 135, 0.1);
+  border: 1px solid rgba(103, 200, 204, 0.2);
+}
+
+.advice-section-title {
+  color: rgb(31, 135, 135);
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(136, 201, 155, 0.5);
+  padding-bottom: 8px;
+}
+
+.advice-section-title:not(:first-child) {
+  margin-top: 30px;
+}
+
+.advice-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px 0;
+}
+
+.advice-item {
+  background: rgba(136, 201, 155, 0.1);
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid rgb(103, 200, 204);
+  line-height: 1.5;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.advice-item:hover {
+  background: rgba(136, 201, 155, 0.15);
+  transform: translateX(5px);
+  border-left-color: rgb(31, 135, 135);
+}
+
+.questions-list .advice-item {
+  border-left-color: rgb(103, 200, 204);
+  background: rgba(103, 200, 204, 0.08);
+}
+
+.tips-list .advice-item {
+  border-left-color: rgb(136, 201, 155);
+  background: rgba(136, 201, 155, 0.08);
+}
+
+.questions-list .advice-item:hover {
+  border-left-color: rgb(31, 135, 135);
+  background: rgba(103, 200, 204, 0.12);
+}
+
+.tips-list .advice-item:hover {
+  border-left-color: rgb(31, 135, 135);
+  background: rgba(136, 201, 155, 0.12);
+}
+
+.no-content-message {
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+  background: rgba(103, 200, 204, 0.05);
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.disclaimer-text {
+  margin-top: 1.5rem;
+  font-style: italic;
+  text-align: center;
+  color: rgb(31, 135, 135);
+  padding: 15px;
+  background: rgba(136, 201, 155, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba(136, 201, 155, 0.3);
+  font-weight: 500;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .doctor-advice-container {
+    padding: 20px;
+  }
+  
+  .advice-section-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  
+  .advice-item {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctor-advice-container {
+    padding: 15px;
+  }
+  
+  .advice-section-title {
+    font-size: 1.1rem;
+  }
+  
+  .advice-item {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .disclaimer-text {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}

@@ -1,0 +1,91 @@
+.vitals-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(31, 135, 135, 0.1);
+  font-size: 0.95rem;
+}
+
+.vitals-table thead {
+  background: linear-gradient(135deg, rgb(31, 135, 135), rgb(103, 200, 204));
+}
+
+.vitals-table th {
+  color: white;
+  font-weight: 600;
+  text-align: left;
+  padding: 16px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+  border: none;
+}
+
+.vitals-table tbody tr {
+  background: white;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(103, 200, 204, 0.2);
+}
+
+.vitals-table tbody tr:hover {
+  background: rgba(136, 201, 155, 0.05);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(31, 135, 135, 0.1);
+}
+
+.vitals-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.vitals-table td {
+  padding: 14px 12px;
+  color: #333;
+  border: none;
+  border-right: 1px solid rgba(103, 200, 204, 0.1);
+}
+
+.vitals-table td:last-child {
+  border-right: none;
+}
+
+.vitals-table tbody tr:nth-child(even) {
+  background: #f8fafa;
+}
+
+.vitals-table tbody tr:nth-child(even):hover {
+  background: rgba(136, 201, 155, 0.08);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .vitals-table {
+    font-size: 0.85rem;
+  }
+  
+  .vitals-table th,
+  .vitals-table td {
+    padding: 10px 8px;
+  }
+  
+  .vitals-table th {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .vitals-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .vitals-table thead {
+    font-size: 0.8rem;
+  }
+  
+  .vitals-table tbody {
+    font-size: 0.8rem;
+  }
+}
